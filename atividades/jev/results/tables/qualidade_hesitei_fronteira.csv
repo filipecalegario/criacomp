@@ -1,0 +1,17 @@
+cruzamento,grupo,condicao,primitivo,n,confianca_media,taxa_acerto
+hesitei,hesitei=0,A,choice,186,0.90247311827957,0.9032258064516129
+hesitei,hesitei=1,A,choice,60,0.8238333333333334,0.75
+hesitei,hesitei=0,A,noul,186,0.391505376344086,0.8548387096774194
+hesitei,hesitei=1,A,noul,60,0.4743333333333333,0.95
+hesitei,hesitei=0,A,score,186,0.7336021505376343,0.6236559139784946
+hesitei,hesitei=1,A,score,60,0.7595000000000002,0.48333333333333334
+hesitei,hesitei=0,A,TODOS,558,0.6758602150537635,0.7939068100358423
+hesitei,hesitei=1,A,TODOS,180,0.6858888888888889,0.7277777777777777
+fronteira_proposital,fronteira_proposital=0,A,choice,204,0.8955882352941179,0.8970588235294118
+fronteira_proposital,fronteira_proposital=1,A,choice,42,0.8235714285714286,0.7142857142857143
+fronteira_proposital,fronteira_proposital=0,A,noul,204,0.38372549019607843,0.8676470588235294
+fronteira_proposital,fronteira_proposital=1,A,noul,42,0.5476190476190477,0.9285714285714286
+fronteira_proposital,fronteira_proposital=0,A,score,204,0.7367647058823529,0.5784313725490197
+fronteira_proposital,fronteira_proposital=1,A,score,42,0.7552380952380953,0.6428571428571429
+fronteira_proposital,fronteira_proposital=0,A,TODOS,612,0.6720261437908497,0.7810457516339869
+fronteira_proposital,fronteira_proposital=1,A,TODOS,126,0.7088095238095238,0.7619047619047619

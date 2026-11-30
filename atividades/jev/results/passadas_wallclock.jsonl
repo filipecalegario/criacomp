@@ -1,0 +1,6 @@
+{"timestamp_utc": "2026-11-30T15:54:55.810578+00:00", "condicao": "A", "passada": "piloto_seq", "workers": 1, "ok": 15, "erros": 0, "wall_s": 7.6304, "throughput_dec_s": 1.9658}
+{"timestamp_utc": "2026-11-30T15:55:18.439873+00:00", "condicao": "B", "passada": "piloto_seq", "workers": 1, "ok": 15, "erros": 0, "wall_s": 22.6291, "throughput_dec_s": 0.6629}
+{"timestamp_utc": "2026-11-30T15:55:40.285838+00:00", "condicao": "C", "passada": "piloto_seq", "workers": 1, "ok": 15, "erros": 0, "wall_s": 21.8458, "throughput_dec_s": 0.6866}
+{"timestamp_utc": "2026-11-30T16:08:36.590347+00:00", "condicao": "A", "passada": "base_sequencial", "workers": 1, "ok": 743, "erros": 0, "wall_s": 391.864, "throughput_dec_s": 1.8961}
+{"timestamp_utc": "2026-11-30T16:09:13.049993+00:00", "condicao": "A", "passada": "base_concorrente", "workers": 4, "ok": 251, "erros": 0, "wall_s": 33.899, "throughput_dec_s": 7.4044}
+{"timestamp_utc": "2026-11-30T16:09:58.251862+00:00", "condicao": "A", "passada": "variacoes", "workers": 1, "ok": 90, "erros": 0, "wall_s": 45.1845, "throughput_dec_s": 1.9918}

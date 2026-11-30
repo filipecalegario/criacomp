@@ -1,0 +1,16 @@
+# Segredos e variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Ambientes Python e caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db

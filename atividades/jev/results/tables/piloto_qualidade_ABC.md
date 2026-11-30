@@ -1,0 +1,11 @@
+| condicao | modelo | primitivo | n | n_itens | acuracia_media | acuracia_voto_majoritario | acuracia_tol1_media | acuracia_tol1_voto_maj | confianca_media |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| A | typesafe/jev-1.13 | choice | 5 | 5 | 1 | 1 | — | — | 0.92 |
+| A | typesafe/jev-1.13 | noul | 5 | 5 | 1 | 1 | — | — | 0.492 |
+| A | typesafe/jev-1.13 | score | 5 | 5 | 0.6 | 0.6 | 1 | 1 | 0.69 |
+| B | openai/gpt-4.1-nano | choice | 5 | 5 | 0.8 | 0.8 | — | — | 0.86 |
+| B | openai/gpt-4.1-nano | noul | 5 | 5 | 0.4 | 0.4 | — | — | 0.56 |
+| B | openai/gpt-4.1-nano | score | 5 | 5 | 0.2 | 0.2 | 0.8 | 0.8 | 0.73 |
+| C | openai/gpt-4.1 | choice | 5 | 5 | 1 | 1 | — | — | 0.966 |
+| C | openai/gpt-4.1 | noul | 5 | 5 | 1 | 1 | — | — | 0.88 |
+| C | openai/gpt-4.1 | score | 5 | 5 | 0.6 | 0.6 | 1 | 1 | 0.892 |

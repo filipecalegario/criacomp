@@ -1,0 +1,2 @@
+n,soma_custos_chamadas_usd,leitura_antes_usd,leitura_depois_usd,variacao_saldo_usd,divergencia_pct,fonte_saldo
+1129,0.052501182,0.001562106,0.054063288,0.052501182,0.0,GET /api/v1/key (usage)
